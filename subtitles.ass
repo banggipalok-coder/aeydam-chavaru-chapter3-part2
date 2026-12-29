@@ -1,0 +1,138 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Chavaru,Anton,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,7,2,2,60,60,300,1
+Style: Watermark,Anton,30,&H8CFFFFFF,&H8CFFFFFF,&HC8000000,&HFF000000,0,0,0,0,100,100,1,0,1,2,0,2,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:01:56.00,Watermark,,0,0,0,,{\pos(540,1635)}@chavaruuu
+Dialogue: 0,0:00:00.00,0:00:00.95,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Pak {\c&H4FC4FF&}Rudi{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.98,0:00:01.78,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}tidak {\c&H4FC4FF&}menggeser{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.78,0:00:02.38,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}patok{\c&HFFFFFF&} itu
+Dialogue: 0,0:00:02.38,0:00:03.15,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}untuk {\c&H4FC4FF&}mencuri{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.15,0:00:03.79,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}tanah{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.67,0:00:05.73,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Dia menggesernya
+Dialogue: 0,0:00:05.73,0:00:06.94,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}untuk {\c&H4FC4FF&}memberi{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.79,0:00:08.42,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Malam{\c&HFFFFFF&} itu
+Dialogue: 0,0:00:08.42,0:00:09.24,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}di {\c&H4FC4FF&}kebun{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.70,0:00:10.46,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}dengan {\c&H4FC4FF&}suara{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.46,0:00:11.10,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}pelan
+Dialogue: 0,0:00:11.18,0:00:11.87,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Rudi{\c&HFFFFFF&} mengaku
+Dialogue: 0,0:00:11.87,0:00:12.60,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}ke {\c&H4FC4FF&}Mada{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.54,0:00:14.22,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Dia sudah
+Dialogue: 0,0:00:14.22,0:00:15.47,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}pulang {\c&H4FC4FF&}seminggu{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.18,0:00:16.89,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Tidur{\c&HFFFFFF&} {\c&H4FC4FF&}sembunyi{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.89,0:00:17.30,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}di rumah
+Dialogue: 0,0:00:17.30,0:00:18.34,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}kosong{\c&HFFFFFF&} ayahnya
+Dialogue: 0,0:00:18.87,0:00:19.49,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}makan dari
+Dialogue: 0,0:00:19.49,0:00:20.13,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}warung{\c&HFFFFFF&} lewat
+Dialogue: 0,0:00:20.13,0:00:21.26,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}jalan {\c&H4FC4FF&}belakang{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.61,0:00:22.12,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}tidak berani
+Dialogue: 0,0:00:22.12,0:00:23.08,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}menampakkan diri
+Dialogue: 0,0:00:24.13,0:00:24.64,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Aku tidak
+Dialogue: 0,0:00:24.64,0:00:25.18,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}pulang waktu
+Dialogue: 0,0:00:25.18,0:00:26.03,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}ayah{\c&HFFFFFF&} {\c&H4FC4FF&}sakit{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.58,0:00:27.07,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Beni{\c&HFFFFFF&} yang
+Dialogue: 0,0:00:27.07,0:00:27.86,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}merawat{\c&HFFFFFF&} {\c&H4FC4FF&}ayah{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.86,0:00:28.85,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}sampai akhir
+Dialogue: 0,0:00:29.34,0:00:30.28,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Aku datang
+Dialogue: 0,0:00:30.28,0:00:31.06,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}hanya {\c&H4FC4FF&}menuntut{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.06,0:00:32.15,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}separuh{\c&HFFFFFF&} {\c&H4FC4FF&}kebun{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.72,0:00:33.54,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Malu{\c&HFFFFFF&} aku
+Dialogue: 0,0:00:33.54,0:00:34.10,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Nak
+Dialogue: 0,0:00:34.65,0:00:35.71,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Jadi
+Dialogue: 0,0:00:36.12,0:00:36.75,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}tiap {\c&H4FC4FF&}malam{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.75,0:00:37.56,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Rudi{\c&HFFFFFF&} {\c&H4FC4FF&}menggeser{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.56,0:00:38.51,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}patok{\c&HFFFFFF&} itu
+Dialogue: 0,0:00:39.20,0:00:40.11,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}memberi{\c&HFFFFFF&} {\c&H4FC4FF&}tanahnya{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.11,0:00:40.87,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}ke {\c&H4FC4FF&}Beni{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.36,0:00:42.38,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}sedikit{\c&HFFFFFF&} demi
+Dialogue: 0,0:00:42.38,0:00:43.27,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}sedikit{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.99,0:00:44.97,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Tanpa {\c&H4FC4FF&}nama{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.56,0:00:46.20,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Tanpa {\c&H4FC4FF&}terima{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.20,0:00:46.79,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}kasih{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.45,0:00:48.04,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Mada{\c&HFFFFFF&} {\c&H4FC4FF&}berjanji{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.04,0:00:48.61,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}tidak
+Dialogue: 0,0:00:49.01,0:00:49.77,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}bercerita ke
+Dialogue: 0,0:00:49.77,0:00:50.70,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}siapa pun
+Dialogue: 0,0:00:51.40,0:00:52.15,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}lalu pulang
+Dialogue: 0,0:00:52.67,0:00:53.11,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Itu bukan
+Dialogue: 0,0:00:53.11,0:00:53.88,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}urusannya
+Dialogue: 0,0:00:54.49,0:00:55.58,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Pagi harinya
+Dialogue: 0,0:00:55.98,0:00:56.49,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}patok{\c&HFFFFFF&} itu
+Dialogue: 0,0:00:56.49,0:00:57.49,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}bergeser{\c&HFFFFFF&} lagi
+Dialogue: 0,0:00:58.04,0:00:58.46,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Kali ini
+Dialogue: 0,0:00:58.46,0:00:59.24,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}sebaliknya{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.80,0:01:00.34,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}tanah{\c&HFFFFFF&} {\c&H4FC4FF&}Rudi{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.34,0:01:01.27,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}yang {\c&H4FC4FF&}bertambah{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.68,0:01:02.15,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}tanah{\c&HFFFFFF&} {\c&H4FC4FF&}Beni{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.15,0:01:02.67,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}yang {\c&H4FC4FF&}berkurang{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.67,0:01:03.47,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}tiga{\c&HFFFFFF&} {\c&H4FC4FF&}meter{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.01,0:01:04.61,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Rudi{\c&HFFFFFF&} sendiri
+Dialogue: 0,0:01:04.61,0:01:05.10,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}kaget{\c&HFFFFFF&} waktu
+Dialogue: 0,0:01:05.10,0:01:05.92,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}melihatnya
+Dialogue: 0,0:01:06.49,0:01:07.41,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Semalam aku
+Dialogue: 0,0:01:07.41,0:01:08.12,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}tidur{\c&HFFFFFF&}
+Dialogue: 0,0:01:08.33,0:01:08.76,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Aku tidak
+Dialogue: 0,0:01:08.76,0:01:09.30,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}keluar{\c&HFFFFFF&} sama
+Dialogue: 0,0:01:09.30,0:01:09.95,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}sekali
+Dialogue: 0,0:01:10.51,0:01:10.95,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Di {\c&H4FC4FF&}tanah{\c&HFFFFFF&}
+Dialogue: 0,0:01:10.95,0:01:11.69,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}basah{\c&HFFFFFF&} sekitar
+Dialogue: 0,0:01:11.69,0:01:12.32,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}patok{\c&HFFFFFF&}
+Dialogue: 0,0:01:12.77,0:01:13.28,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}ada {\c&H4FC4FF&}jejak{\c&HFFFFFF&}
+Dialogue: 0,0:01:13.28,0:01:14.12,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}kaki{\c&HFFFFFF&} {\c&H4FC4FF&}baru{\c&HFFFFFF&}
+Dialogue: 0,0:01:14.82,0:01:15.33,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Lebih {\c&H4FC4FF&}besar{\c&HFFFFFF&}
+Dialogue: 0,0:01:15.33,0:01:15.83,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}dari {\c&H4FC4FF&}jejak{\c&HFFFFFF&}
+Dialogue: 0,0:01:15.83,0:01:16.41,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Rudi{\c&HFFFFFF&}
+Dialogue: 0,0:01:17.26,0:01:17.77,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Jejak{\c&HFFFFFF&} itu
+Dialogue: 0,0:01:17.77,0:01:18.42,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}mengelilingi{\c&HFFFFFF&}
+Dialogue: 0,0:01:18.42,0:01:19.02,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}patok{\c&HFFFFFF&}
+Dialogue: 0,0:01:19.64,0:01:20.14,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}lalu {\c&H4FC4FF&}hilang{\c&HFFFFFF&}
+Dialogue: 0,0:01:20.14,0:01:20.50,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}di jalan
+Dialogue: 0,0:01:20.50,0:01:21.11,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}tanah{\c&HFFFFFF&} menuju
+Dialogue: 0,0:01:21.11,0:01:21.71,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}kampung{\c&HFFFFFF&}
+Dialogue: 0,0:01:22.47,0:01:23.18,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Malam{\c&HFFFFFF&} berikutnya
+Dialogue: 0,0:01:23.18,0:01:23.74,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Mada{\c&HFFFFFF&}
+Dialogue: 0,0:01:24.03,0:01:24.72,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}berjaga{\c&HFFFFFF&} lagi
+Dialogue: 0,0:01:24.72,0:01:25.14,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}di balik
+Dialogue: 0,0:01:25.14,0:01:26.16,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}pohon {\c&H4FC4FF&}kelapa{\c&HFFFFFF&}
+Dialogue: 0,0:01:26.93,0:01:27.38,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}senter{\c&HFFFFFF&} di
+Dialogue: 0,0:01:27.38,0:01:28.01,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}tangan
+Dialogue: 0,0:01:28.46,0:01:29.08,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}mati{\c&HFFFFFF&}
+Dialogue: 0,0:01:29.85,0:01:30.26,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Jam dua
+Dialogue: 0,0:01:30.26,0:01:31.16,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}belas{\c&HFFFFFF&} lewat
+Dialogue: 0,0:01:31.61,0:01:32.13,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}dari arah
+Dialogue: 0,0:01:32.13,0:01:32.85,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}kampung{\c&HFFFFFF&} terdengar
+Dialogue: 0,0:01:32.85,0:01:33.41,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}langkah{\c&HFFFFFF&} pelan
+Dialogue: 0,0:01:33.41,0:01:33.80,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}di {\c&H4FC4FF&}daun{\c&HFFFFFF&}
+Dialogue: 0,0:01:33.80,0:01:34.41,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}kering{\c&HFFFFFF&}
+Dialogue: 0,0:01:34.89,0:01:35.96,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Seseorang{\c&HFFFFFF&} berjalan
+Dialogue: 0,0:01:35.96,0:01:36.43,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}ke tengah
+Dialogue: 0,0:01:36.43,0:01:37.07,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}kebun{\c&HFFFFFF&}
+Dialogue: 0,0:01:37.72,0:01:38.30,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}berhenti{\c&HFFFFFF&} di
+Dialogue: 0,0:01:38.30,0:01:39.19,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}patok{\c&HFFFFFF&} itu
+Dialogue: 0,0:01:39.75,0:01:40.65,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}lalu {\c&H4FC4FF&}berlutut{\c&HFFFFFF&}
+Dialogue: 0,0:01:40.92,0:01:41.58,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}sama seperti
+Dialogue: 0,0:01:41.58,0:01:42.11,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Rudi{\c&HFFFFFF&} {\c&H4FC4FF&}malam{\c&HFFFFFF&}
+Dialogue: 0,0:01:42.11,0:01:42.69,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}itu
+Dialogue: 0,0:01:43.18,0:01:43.88,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Mada{\c&HFFFFFF&} mengangkat
+Dialogue: 0,0:01:43.88,0:01:44.64,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}senternya{\c&HFFFFFF&}
+Dialogue: 0,0:01:45.18,0:01:45.87,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Jarinya{\c&HFFFFFF&} sudah
+Dialogue: 0,0:01:45.87,0:01:46.63,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}di {\c&H4FC4FF&}tombol{\c&HFFFFFF&}
+Dialogue: 0,0:01:47.15,0:01:47.71,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Dari dalam
+Dialogue: 0,0:01:47.71,0:01:48.32,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}gelap{\c&HFFFFFF&}
+Dialogue: 0,0:01:48.61,0:01:49.11,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}suara{\c&HFFFFFF&} itu
+Dialogue: 0,0:01:49.11,0:01:49.97,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}berkata pelan
+Dialogue: 0,0:01:50.72,0:01:51.62,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}Jangan{\c&HFFFFFF&} {\c&H4FC4FF&}nyalakan{\c&HFFFFFF&}
+Dialogue: 0,0:01:51.62,0:01:51.99,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}{\c&H4FC4FF&}senter{\c&HFFFFFF&}
+Dialogue: 0,0:01:51.99,0:01:52.30,Chavaru,,0,0,0,,{\pos(540,1570)\fad(40,0)\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Nak
+Dialogue: 1,0:00:00.00,0:01:52.90,Chavaru,,0,0,0,,{\an7\bord0\shad0\pos(56,210)\fad(180,180)\p1\c&H2A1C10&\1a&H50&}m 0 0 l 150 0 l 150 64 l 0 64{\p0}
+Dialogue: 2,0:00:00.00,0:01:52.90,Chavaru,,0,0,0,,{\an7\bord0\shad0\pos(56,210)\fad(180,180)\p1\c&H4FC4FF&}m 0 0 l 8 0 l 8 64 l 0 64{\p0}
+Dialogue: 3,0:00:00.00,0:01:52.90,Chavaru,,0,0,0,,{\an7\bord0\shad0\pos(84,220)\fad(180,180)\fs38\c&HFFFFFF&}PART 2
